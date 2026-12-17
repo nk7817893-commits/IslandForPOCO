@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="surface_bg">#0F1115</color>
+    <color name="surface_card">#1A1D24</color>
+    <color name="text_primary">#F3F5F8</color>
+    <color name="text_secondary">#9AA4B5</color>
+    <color name="divider_color">#2B303B</color>
+</resources>

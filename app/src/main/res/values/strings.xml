@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dynamic Island</string>
+    <string name="accessibility_service_label">Dynamic Island Overlay</string>
+    <string name="accessibility_service_description">Displays the lightweight offline Dynamic Island capsule at the top of the screen. Does not read screen content or access the internet.</string>
+    <string name="notification_service_label">Dynamic Island Listener</string>
+
+    <string name="test_popup">Test Popup</string>
+    <string name="test_popup_title">Dynamic Island Active</string>
+    <string name="test_popup_subtitle">Visible 6s test capsule</string>
+    <string name="enable_accessibility_toast">Enable Dynamic Island in Accessibility Settings first</string>
+
+    <string name="permissions_section">Permissions &amp; Keep-Alive</string>
+    <string name="btn_accessibility">Accessibility</string>
+    <string name="btn_notification_access">Notification Access</string>
+    <string name="btn_battery_opt">Battery Optimization</string>
+    <string name="btn_autostart">MIUI / HyperOS Autostart</string>
+
+    <string name="status_enabled">Enabled</string>
+    <string name="status_disabled">Required</string>
+    <string name="status_unrestricted">Unrestricted</string>
+    <string name="status_restricted">Optimize Off</string>
+    <string name="status_tap_to_check">Tap to open</string>
+
+    <string name="apps_section">Notification App Filter</string>
+    <string name="allowed_apps_title">Allowed Apps</string>
+    <string name="allowed_apps_button">Allowed Apps</string>
+    <string name="search_apps_hint">Search apps or package…</string>
+    <string name="allow_all">Allow All</string>
+    <string name="disable_all">Disable All</string>
+    <string name="show_system_apps">System apps</string>
+
+    <string name="geometry_section">Capsule Position &amp; Size</string>
+    <string name="label_x_offset">Horizontal X</string>
+    <string name="label_y_offset">Vertical Y</string>
+    <string name="label_width">Width</string>
+    <string name="label_height">Height</string>
+    <string name="reset_geometry">Reset Default</string>
+
+    <string name="behavior_section">Smart Visibility &amp; Duration</string>
+    <string name="label_duration">Notification Duration</string>
+    <string name="keep_until_swiped">Keep notification until swiped up</string>
+    <string name="behavior_hint">Hidden automatically when idle. Stays visible during active music playback or ongoing calls. System notifications and app badges are never cleared.</string>
+
+    <string name="fgs_channel_name">Dynamic Island Service</string>
+    <string name="fgs_notification_title">Dynamic Island is running</string>
+    <string name="fgs_notification_text">Offline lightweight overlay active</string>
+
+    <string name="autostart_fallback_toast">Autostart screen not found on this device; opened App Info</string>
+    <string name="battery_fallback_toast">Opened Battery Optimization settings</string>
+
+    <string name="cd_icon">App Icon</string>
+    <string name="cd_prev">Previous track</string>
+    <string name="cd_play_pause">Play or Pause</string>
+    <string name="cd_next">Next track</string>
+    <string name="cd_close">Dismiss</string>
+</resources>
